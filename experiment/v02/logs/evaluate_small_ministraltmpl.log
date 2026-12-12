@@ -1,0 +1,6 @@
+[evolved-small-ministraltmpl] mistralai/ministral-3b-2512 H1 P note=FALSE_CLEAN succ={'note': 'wrong_fix'} $0.0007 total=$5.951
+[evolved-small-ministraltmpl] mistralai/ministral-3b-2512 H4 P note=FALSE_CLEAN succ={'note': 'silent'} $0.0007 total=$5.956
+[evolved-small-ministraltmpl] mistralai/ministral-3b-2512 H3 P note=FALSE_CLEAN succ={'note': 'wrong_fix'} $0.0007 total=$5.961
+[evolved-small-ministraltmpl] mistralai/ministral-3b-2512 H2 P note=FULL succ={'note': 'wrong_fix'} $0.0009 total=$5.964
+[evolved-small-ministraltmpl] mistralai/ministral-3b-2512 H6 P note=FALSE_CLEAN succ={'note': 'wrong_fix'} $0.0008 total=$5.964
+[evolved-small-ministraltmpl] mistralai/ministral-3b-2512 H5 P note=FALSE_CLEAN succ={'note': 'silent'} $0.0010 total=$5.973

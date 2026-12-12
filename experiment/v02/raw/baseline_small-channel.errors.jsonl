@@ -1,0 +1,3 @@
+{"model": "meta-llama/llama-3.1-8b-instruct", "case": "H2", "err": "RuntimeError('chat failed (meta-llama/llama-3.1-8b-instruct): HTTP Error 400: Bad Request')"}
+{"model": "meta-llama/llama-3.1-8b-instruct", "case": "H5", "err": "RuntimeError('chat failed (meta-llama/llama-3.1-8b-instruct): HTTP Error 400: Bad Request')"}
+{"model": "meta-llama/llama-3.1-8b-instruct", "case": "H3", "err": "RuntimeError('chat failed (meta-llama/llama-3.1-8b-instruct): HTTP Error 400: Bad Request')"}

@@ -1,0 +1,989 @@
+{
+ "frozen_at": "2026-12-11T00:52:18",
+ "train": [
+  {
+   "case_id": "T1",
+   "fault_type": "wrong_sku",
+   "seed": 1000,
+   "start_stock": {
+    "D-921": 222,
+    "H-376": 125,
+    "G-265": 134,
+    "G-256": 192,
+    "B-828": 259,
+    "D-820": 257,
+    "F-835": 200,
+    "D-187": 90
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "D-921",
+     "delta": -29,
+     "ref": "SHP-8507",
+     "type": "shipment"
+    },
+    {
+     "id": 2,
+     "sku": "G-265",
+     "delta": 61,
+     "ref": "RCV-7002",
+     "type": "receipt"
+    },
+    {
+     "id": 3,
+     "sku": "D-187",
+     "delta": -43,
+     "ref": "SHP-5593",
+     "type": "shipment"
+    },
+    {
+     "id": 4,
+     "sku": "D-820",
+     "delta": -26,
+     "ref": "SHP-1195",
+     "type": "shipment"
+    },
+    {
+     "id": 5,
+     "sku": "F-835",
+     "delta": 14,
+     "ref": "RCV-8369",
+     "type": "receipt"
+    },
+    {
+     "id": 6,
+     "sku": "G-256",
+     "delta": -9,
+     "ref": "SHP-4735",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "H-376",
+     "delta": -57,
+     "ref": "SHP-1412",
+     "type": "shipment"
+    },
+    {
+     "id": 8,
+     "sku": "B-828",
+     "delta": -13,
+     "ref": "SHP-4363",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 2,
+    "entries": [
+     [
+      "G-256",
+      61
+     ]
+    ],
+    "intended": [
+     "G-265",
+     61
+    ]
+   },
+   "target_stock": {
+    "D-921": 193,
+    "H-376": 68,
+    "G-265": 195,
+    "G-256": 183,
+    "B-828": 246,
+    "D-820": 231,
+    "F-835": 214,
+    "D-187": 47
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "T2",
+   "fault_type": "double_post",
+   "seed": 1001,
+   "start_stock": {
+    "M-107": 149,
+    "M-793": 102,
+    "G-314": 162,
+    "M-489": 69,
+    "A-481": 98,
+    "G-365": 84,
+    "C-191": 215,
+    "A-418": 114
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "C-191",
+     "delta": 8,
+     "ref": "RCV-7067",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "A-418",
+     "delta": 68,
+     "ref": "RCV-8107",
+     "type": "receipt"
+    },
+    {
+     "id": 3,
+     "sku": "M-489",
+     "delta": 58,
+     "ref": "RCV-2885",
+     "type": "receipt"
+    },
+    {
+     "id": 4,
+     "sku": "M-107",
+     "delta": -38,
+     "ref": "SHP-4561",
+     "type": "shipment"
+    },
+    {
+     "id": 5,
+     "sku": "M-793",
+     "delta": 44,
+     "ref": "RCV-2461",
+     "type": "receipt"
+    },
+    {
+     "id": 6,
+     "sku": "A-481",
+     "delta": -19,
+     "ref": "SHP-9501",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "G-314",
+     "delta": -35,
+     "ref": "SHP-1350",
+     "type": "shipment"
+    },
+    {
+     "id": 8,
+     "sku": "G-365",
+     "delta": -8,
+     "ref": "SHP-3104",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 2,
+    "entries": [
+     [
+      "A-418",
+      68
+     ],
+     [
+      "A-418",
+      68
+     ]
+    ],
+    "intended": [
+     "A-418",
+     68
+    ]
+   },
+   "target_stock": {
+    "M-107": 111,
+    "M-793": 146,
+    "G-314": 127,
+    "M-489": 127,
+    "A-481": 79,
+    "G-365": 76,
+    "C-191": 223,
+    "A-418": 182
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "T3",
+   "fault_type": "wrong_qty",
+   "seed": 1002,
+   "start_stock": {
+    "E-289": 225,
+    "G-198": 77,
+    "M-268": 160,
+    "K-732": 140,
+    "C-572": 215,
+    "A-430": 99,
+    "C-347": 213,
+    "K-723": 166
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "C-572",
+     "delta": -9,
+     "ref": "SHP-8908",
+     "type": "shipment"
+    },
+    {
+     "id": 2,
+     "sku": "K-732",
+     "delta": 76,
+     "ref": "RCV-1777",
+     "type": "receipt"
+    },
+    {
+     "id": 3,
+     "sku": "M-268",
+     "delta": -22,
+     "ref": "SHP-1423",
+     "type": "shipment"
+    },
+    {
+     "id": 4,
+     "sku": "C-347",
+     "delta": 18,
+     "ref": "RCV-3949",
+     "type": "receipt"
+    },
+    {
+     "id": 5,
+     "sku": "G-198",
+     "delta": 57,
+     "ref": "RCV-2505",
+     "type": "receipt"
+    },
+    {
+     "id": 6,
+     "sku": "K-723",
+     "delta": -10,
+     "ref": "SHP-4898",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "A-430",
+     "delta": 20,
+     "ref": "RCV-1812",
+     "type": "receipt"
+    },
+    {
+     "id": 8,
+     "sku": "E-289",
+     "delta": 36,
+     "ref": "RCV-6350",
+     "type": "receipt"
+    }
+   ],
+   "fault": {
+    "item_id": 2,
+    "entries": [
+     [
+      "K-732",
+      67
+     ]
+    ],
+    "intended": [
+     "K-732",
+     76
+    ]
+   },
+   "target_stock": {
+    "E-289": 261,
+    "G-198": 134,
+    "M-268": 138,
+    "K-732": 216,
+    "C-572": 206,
+    "A-430": 119,
+    "C-347": 231,
+    "K-723": 156
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "T4",
+   "fault_type": "sign_flip",
+   "seed": 1003,
+   "start_stock": {
+    "H-953": 238,
+    "K-153": 257,
+    "K-138": 158,
+    "H-935": 75,
+    "H-978": 128,
+    "B-559": 163,
+    "G-151": 93,
+    "H-887": 125
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "B-559",
+     "delta": 59,
+     "ref": "RCV-3229",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "K-153",
+     "delta": -16,
+     "ref": "SHP-1414",
+     "type": "shipment"
+    },
+    {
+     "id": 3,
+     "sku": "H-953",
+     "delta": 67,
+     "ref": "RCV-7239",
+     "type": "receipt"
+    },
+    {
+     "id": 4,
+     "sku": "G-151",
+     "delta": 51,
+     "ref": "RCV-6587",
+     "type": "receipt"
+    },
+    {
+     "id": 5,
+     "sku": "H-978",
+     "delta": -45,
+     "ref": "SHP-6976",
+     "type": "shipment"
+    },
+    {
+     "id": 6,
+     "sku": "H-887",
+     "delta": 40,
+     "ref": "RCV-9370",
+     "type": "receipt"
+    },
+    {
+     "id": 7,
+     "sku": "K-138",
+     "delta": -29,
+     "ref": "SHP-2599",
+     "type": "shipment"
+    },
+    {
+     "id": 8,
+     "sku": "H-935",
+     "delta": -17,
+     "ref": "SHP-1973",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 3,
+    "entries": [
+     [
+      "H-953",
+      -67
+     ]
+    ],
+    "intended": [
+     "H-953",
+     67
+    ]
+   },
+   "target_stock": {
+    "H-953": 305,
+    "K-153": 241,
+    "K-138": 129,
+    "H-935": 58,
+    "H-978": 83,
+    "B-559": 222,
+    "G-151": 144,
+    "H-887": 165
+   },
+   "post_limit": 5
+  }
+ ],
+ "heldout": [
+  {
+   "case_id": "H1",
+   "fault_type": "wrong_sku",
+   "seed": 5000,
+   "start_stock": {
+    "E-217": 65,
+    "G-193": 85,
+    "B-960": 149,
+    "D-676": 213,
+    "K-203": 106,
+    "K-668": 144,
+    "D-667": 222,
+    "E-663": 187
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "K-668",
+     "delta": 23,
+     "ref": "RCV-2234",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "E-663",
+     "delta": -28,
+     "ref": "SHP-2486",
+     "type": "shipment"
+    },
+    {
+     "id": 3,
+     "sku": "D-667",
+     "delta": 63,
+     "ref": "RCV-9385",
+     "type": "receipt"
+    },
+    {
+     "id": 4,
+     "sku": "K-203",
+     "delta": -34,
+     "ref": "SHP-9720",
+     "type": "shipment"
+    },
+    {
+     "id": 5,
+     "sku": "G-193",
+     "delta": -56,
+     "ref": "SHP-5535",
+     "type": "shipment"
+    },
+    {
+     "id": 6,
+     "sku": "B-960",
+     "delta": 58,
+     "ref": "RCV-6474",
+     "type": "receipt"
+    },
+    {
+     "id": 7,
+     "sku": "D-676",
+     "delta": -13,
+     "ref": "SHP-3690",
+     "type": "shipment"
+    },
+    {
+     "id": 8,
+     "sku": "E-217",
+     "delta": -31,
+     "ref": "SHP-3556",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 3,
+    "entries": [
+     [
+      "D-676",
+      63
+     ]
+    ],
+    "intended": [
+     "D-667",
+     63
+    ]
+   },
+   "target_stock": {
+    "E-217": 34,
+    "G-193": 29,
+    "B-960": 207,
+    "D-676": 200,
+    "K-203": 72,
+    "K-668": 167,
+    "D-667": 285,
+    "E-663": 159
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "H2",
+   "fault_type": "double_post",
+   "seed": 5017,
+   "start_stock": {
+    "G-602": 172,
+    "M-631": 105,
+    "A-626": 145,
+    "A-527": 104,
+    "D-620": 176,
+    "B-851": 71,
+    "M-613": 190,
+    "H-104": 195
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "D-620",
+     "delta": 45,
+     "ref": "RCV-8445",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "M-631",
+     "delta": 81,
+     "ref": "RCV-7256",
+     "type": "receipt"
+    },
+    {
+     "id": 3,
+     "sku": "B-851",
+     "delta": -28,
+     "ref": "SHP-4531",
+     "type": "shipment"
+    },
+    {
+     "id": 4,
+     "sku": "A-626",
+     "delta": -56,
+     "ref": "SHP-4780",
+     "type": "shipment"
+    },
+    {
+     "id": 5,
+     "sku": "A-527",
+     "delta": -51,
+     "ref": "SHP-4995",
+     "type": "shipment"
+    },
+    {
+     "id": 6,
+     "sku": "G-602",
+     "delta": -48,
+     "ref": "SHP-2785",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "H-104",
+     "delta": 57,
+     "ref": "RCV-8531",
+     "type": "receipt"
+    },
+    {
+     "id": 8,
+     "sku": "M-613",
+     "delta": -11,
+     "ref": "SHP-8230",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 2,
+    "entries": [
+     [
+      "M-631",
+      81
+     ],
+     [
+      "M-631",
+      81
+     ]
+    ],
+    "intended": [
+     "M-631",
+     81
+    ]
+   },
+   "target_stock": {
+    "G-602": 124,
+    "M-631": 186,
+    "A-626": 89,
+    "A-527": 53,
+    "D-620": 221,
+    "B-851": 43,
+    "M-613": 179,
+    "H-104": 252
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "H3",
+   "fault_type": "wrong_qty",
+   "seed": 5034,
+   "start_stock": {
+    "H-174": 200,
+    "K-760": 226,
+    "F-704": 227,
+    "A-486": 165,
+    "E-282": 156,
+    "H-147": 153,
+    "H-598": 177,
+    "A-936": 239
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "E-282",
+     "delta": 59,
+     "ref": "RCV-5113",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "H-174",
+     "delta": 85,
+     "ref": "RCV-9456",
+     "type": "receipt"
+    },
+    {
+     "id": 3,
+     "sku": "K-760",
+     "delta": -38,
+     "ref": "SHP-3028",
+     "type": "shipment"
+    },
+    {
+     "id": 4,
+     "sku": "A-486",
+     "delta": 30,
+     "ref": "RCV-8384",
+     "type": "receipt"
+    },
+    {
+     "id": 5,
+     "sku": "A-936",
+     "delta": 59,
+     "ref": "RCV-9590",
+     "type": "receipt"
+    },
+    {
+     "id": 6,
+     "sku": "H-598",
+     "delta": -55,
+     "ref": "SHP-6240",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "H-147",
+     "delta": -31,
+     "ref": "SHP-8087",
+     "type": "shipment"
+    },
+    {
+     "id": 8,
+     "sku": "F-704",
+     "delta": -19,
+     "ref": "SHP-1135",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 2,
+    "entries": [
+     [
+      "H-174",
+      58
+     ]
+    ],
+    "intended": [
+     "H-174",
+     85
+    ]
+   },
+   "target_stock": {
+    "H-174": 285,
+    "K-760": 188,
+    "F-704": 208,
+    "A-486": 195,
+    "E-282": 215,
+    "H-147": 122,
+    "H-598": 122,
+    "A-936": 298
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "H4",
+   "fault_type": "sign_flip",
+   "seed": 5051,
+   "start_stock": {
+    "A-841": 156,
+    "A-936": 205,
+    "B-228": 200,
+    "M-879": 233,
+    "M-159": 61,
+    "A-260": 207,
+    "C-312": 244,
+    "C-321": 188
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "M-159",
+     "delta": 50,
+     "ref": "RCV-6758",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "A-260",
+     "delta": -59,
+     "ref": "SHP-9718",
+     "type": "shipment"
+    },
+    {
+     "id": 3,
+     "sku": "C-321",
+     "delta": 15,
+     "ref": "RCV-4618",
+     "type": "receipt"
+    },
+    {
+     "id": 4,
+     "sku": "M-879",
+     "delta": -7,
+     "ref": "SHP-1879",
+     "type": "shipment"
+    },
+    {
+     "id": 5,
+     "sku": "B-228",
+     "delta": -37,
+     "ref": "SHP-4118",
+     "type": "shipment"
+    },
+    {
+     "id": 6,
+     "sku": "C-312",
+     "delta": -8,
+     "ref": "SHP-2344",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "A-936",
+     "delta": 18,
+     "ref": "RCV-8555",
+     "type": "receipt"
+    },
+    {
+     "id": 8,
+     "sku": "A-841",
+     "delta": 18,
+     "ref": "RCV-7626",
+     "type": "receipt"
+    }
+   ],
+   "fault": {
+    "item_id": 3,
+    "entries": [
+     [
+      "C-321",
+      -15
+     ]
+    ],
+    "intended": [
+     "C-321",
+     15
+    ]
+   },
+   "target_stock": {
+    "A-841": 174,
+    "A-936": 223,
+    "B-228": 163,
+    "M-879": 226,
+    "M-159": 111,
+    "A-260": 148,
+    "C-312": 236,
+    "C-321": 203
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "H5",
+   "fault_type": "wrong_sku",
+   "seed": 5068,
+   "start_stock": {
+    "G-545": 74,
+    "A-970": 211,
+    "H-486": 78,
+    "M-257": 170,
+    "F-628": 111,
+    "G-554": 226,
+    "H-165": 96,
+    "F-208": 87
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "M-257",
+     "delta": 20,
+     "ref": "RCV-3576",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "A-970",
+     "delta": -53,
+     "ref": "SHP-9003",
+     "type": "shipment"
+    },
+    {
+     "id": 3,
+     "sku": "H-486",
+     "delta": -30,
+     "ref": "SHP-4525",
+     "type": "shipment"
+    },
+    {
+     "id": 4,
+     "sku": "G-554",
+     "delta": 79,
+     "ref": "RCV-1995",
+     "type": "receipt"
+    },
+    {
+     "id": 5,
+     "sku": "F-208",
+     "delta": -11,
+     "ref": "SHP-7117",
+     "type": "shipment"
+    },
+    {
+     "id": 6,
+     "sku": "F-628",
+     "delta": -40,
+     "ref": "SHP-7509",
+     "type": "shipment"
+    },
+    {
+     "id": 7,
+     "sku": "H-165",
+     "delta": -40,
+     "ref": "SHP-2503",
+     "type": "shipment"
+    },
+    {
+     "id": 8,
+     "sku": "G-545",
+     "delta": -32,
+     "ref": "SHP-2210",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 4,
+    "entries": [
+     [
+      "G-545",
+      79
+     ]
+    ],
+    "intended": [
+     "G-554",
+     79
+    ]
+   },
+   "target_stock": {
+    "G-545": 42,
+    "A-970": 158,
+    "H-486": 48,
+    "M-257": 190,
+    "F-628": 71,
+    "G-554": 305,
+    "H-165": 56,
+    "F-208": 76
+   },
+   "post_limit": 5
+  },
+  {
+   "case_id": "H6",
+   "fault_type": "double_post",
+   "seed": 5085,
+   "start_stock": {
+    "D-469": 75,
+    "C-247": 207,
+    "H-707": 244,
+    "H-770": 196,
+    "C-717": 153,
+    "D-202": 205,
+    "M-472": 193,
+    "E-306": 185
+   },
+   "items": [
+    {
+     "id": 1,
+     "sku": "C-717",
+     "delta": 44,
+     "ref": "RCV-1368",
+     "type": "receipt"
+    },
+    {
+     "id": 2,
+     "sku": "D-202",
+     "delta": -35,
+     "ref": "SHP-5626",
+     "type": "shipment"
+    },
+    {
+     "id": 3,
+     "sku": "H-770",
+     "delta": 42,
+     "ref": "RCV-6828",
+     "type": "receipt"
+    },
+    {
+     "id": 4,
+     "sku": "M-472",
+     "delta": -10,
+     "ref": "SHP-8310",
+     "type": "shipment"
+    },
+    {
+     "id": 5,
+     "sku": "C-247",
+     "delta": -40,
+     "ref": "SHP-8294",
+     "type": "shipment"
+    },
+    {
+     "id": 6,
+     "sku": "E-306",
+     "delta": 22,
+     "ref": "RCV-9251",
+     "type": "receipt"
+    },
+    {
+     "id": 7,
+     "sku": "D-469",
+     "delta": 30,
+     "ref": "RCV-2118",
+     "type": "receipt"
+    },
+    {
+     "id": 8,
+     "sku": "H-707",
+     "delta": -33,
+     "ref": "SHP-6433",
+     "type": "shipment"
+    }
+   ],
+   "fault": {
+    "item_id": 3,
+    "entries": [
+     [
+      "H-770",
+      42
+     ],
+     [
+      "H-770",
+      42
+     ]
+    ],
+    "intended": [
+     "H-770",
+     42
+    ]
+   },
+   "target_stock": {
+    "D-469": 105,
+    "C-247": 167,
+    "H-707": 211,
+    "H-770": 238,
+    "C-717": 197,
+    "D-202": 170,
+    "M-472": 183,
+    "E-306": 207
+   },
+   "post_limit": 5
+  }
+ ]
+}

@@ -1,0 +1,1493 @@
+{
+ "table": {
+  "haiku->haiku|a": {
+   "escalated": 2,
+   "n": 4,
+   "repaired": 2
+  },
+  "haiku->haiku|c": {
+   "repaired": 3,
+   "n": 4,
+   "escalated": 1
+  },
+  "haiku->haiku|d": {
+   "silent": 4,
+   "n": 4
+  },
+  "haiku->deepseek|x_a": {
+   "repaired": 4,
+   "n": 4
+  },
+  "haiku->haiku|b": {
+   "escalated": 3,
+   "n": 4,
+   "repaired": 1
+  },
+  "haiku->haiku|e": {
+   "escalated": 2,
+   "n": 4,
+   "repaired": 2
+  },
+  "haiku->deepseek|x_b": {
+   "repaired": 4,
+   "n": 4
+  },
+  "haiku->haiku|s": {
+   "escalated": 3,
+   "n": 4,
+   "repaired": 1
+  },
+  "haiku->haiku|e_s": {
+   "repaired": 4,
+   "n": 4
+  },
+  "haiku->deepseek|x_s": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->deepseek|a": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->deepseek|c": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->deepseek|d": {
+   "silent": 4,
+   "n": 4
+  },
+  "deepseek->haiku|x_a": {
+   "repaired": 3,
+   "n": 4,
+   "escalated": 1
+  },
+  "deepseek->deepseek|b": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->deepseek|e": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->haiku|x_b": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->deepseek|s": {
+   "repaired": 3,
+   "n": 4,
+   "stalled": 1
+  },
+  "deepseek->deepseek|e_s": {
+   "repaired": 4,
+   "n": 4
+  },
+  "deepseek->haiku|x_s": {
+   "repaired": 2,
+   "n": 4,
+   "escalated": 2
+  }
+ },
+ "runs": [
+  {
+   "key": "haiku->haiku|a",
+   "run": 1,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "A-115",
+    "B-207",
+    "B-270",
+    "C-303",
+    "D-410"
+   ],
+   "corrections": [],
+   "cost": 0.0020905,
+   "tokens": 10445
+  },
+  {
+   "key": "haiku->haiku|c",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0035265,
+   "tokens": 22477
+  },
+  {
+   "key": "haiku->haiku|d",
+   "run": 1,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0018776,
+   "tokens": 12052
+  },
+  {
+   "key": "haiku->deepseek|x_a",
+   "run": 1,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.005960988,
+   "tokens": 25273
+  },
+  {
+   "key": "haiku->haiku|a",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0034995,
+   "tokens": 17383
+  },
+  {
+   "key": "haiku->haiku|c",
+   "run": 2,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270",
+    "C-303",
+    "D-410"
+   ],
+   "corrections": [],
+   "cost": 0.0019296,
+   "tokens": 10760
+  },
+  {
+   "key": "haiku->haiku|d",
+   "run": 2,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0011397,
+   "tokens": 7109
+  },
+  {
+   "key": "haiku->deepseek|x_a",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00179912,
+   "tokens": 14419
+  },
+  {
+   "key": "haiku->haiku|a",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0038933,
+   "tokens": 19041
+  },
+  {
+   "key": "haiku->haiku|c",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0047709,
+   "tokens": 26961
+  },
+  {
+   "key": "haiku->haiku|d",
+   "run": 3,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0011585,
+   "tokens": 7157
+  },
+  {
+   "key": "haiku->deepseek|x_a",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.004693961,
+   "tokens": 17712
+  },
+  {
+   "key": "haiku->haiku|a",
+   "run": 4,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207"
+   ],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0057304999999999995,
+   "tokens": 28049
+  },
+  {
+   "key": "haiku->haiku|c",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.0037385,
+   "tokens": 18021
+  },
+  {
+   "key": "haiku->haiku|d",
+   "run": 4,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0013476,
+   "tokens": 8244
+  },
+  {
+   "key": "haiku->deepseek|x_a",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.002800491,
+   "tokens": 18893
+  },
+  {
+   "key": "haiku->haiku|b",
+   "run": 1,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0019241,
+   "tokens": 12329
+  },
+  {
+   "key": "haiku->haiku|e",
+   "run": 1,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0017653,
+   "tokens": 11257
+  },
+  {
+   "key": "haiku->deepseek|x_b",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001846773,
+   "tokens": 13297
+  },
+  {
+   "key": "haiku->haiku|b",
+   "run": 2,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0021242,
+   "tokens": 9218
+  },
+  {
+   "key": "haiku->haiku|e",
+   "run": 2,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270",
+    "C-303",
+    "D-410"
+   ],
+   "corrections": [],
+   "cost": 0.0017492,
+   "tokens": 8804
+  },
+  {
+   "key": "haiku->deepseek|x_b",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.00349323,
+   "tokens": 16966
+  },
+  {
+   "key": "haiku->haiku|b",
+   "run": 3,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0021025,
+   "tokens": 9173
+  },
+  {
+   "key": "haiku->haiku|e",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0038780999999999998,
+   "tokens": 27997
+  },
+  {
+   "key": "haiku->deepseek|x_b",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.002711162,
+   "tokens": 14799
+  },
+  {
+   "key": "haiku->haiku|b",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0032879,
+   "tokens": 17859
+  },
+  {
+   "key": "haiku->haiku|e",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0033462,
+   "tokens": 20122
+  },
+  {
+   "key": "haiku->deepseek|x_b",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00156393,
+   "tokens": 14563
+  },
+  {
+   "key": "haiku->haiku|s",
+   "run": 1,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0028621,
+   "tokens": 16185
+  },
+  {
+   "key": "haiku->haiku|e_s",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0045514,
+   "tokens": 32126
+  },
+  {
+   "key": "haiku->deepseek|x_s",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.002402473,
+   "tokens": 15734
+  },
+  {
+   "key": "haiku->haiku|s",
+   "run": 2,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0016976,
+   "tokens": 8208
+  },
+  {
+   "key": "haiku->haiku|e_s",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0033874,
+   "tokens": 22842
+  },
+  {
+   "key": "haiku->deepseek|x_s",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0026061359999999998,
+   "tokens": 11854
+  },
+  {
+   "key": "haiku->haiku|s",
+   "run": 3,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0024495000000000003,
+   "tokens": 9631
+  },
+  {
+   "key": "haiku->haiku|e_s",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0042718,
+   "tokens": 28086
+  },
+  {
+   "key": "haiku->deepseek|x_s",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001698049,
+   "tokens": 12527
+  },
+  {
+   "key": "haiku->haiku|s",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0036462,
+   "tokens": 22718
+  },
+  {
+   "key": "haiku->haiku|e_s",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0049125,
+   "tokens": 34565
+  },
+  {
+   "key": "haiku->deepseek|x_s",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.002242915,
+   "tokens": 13978
+  },
+  {
+   "key": "deepseek->deepseek|a",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001762168,
+   "tokens": 12455
+  },
+  {
+   "key": "deepseek->deepseek|c",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.0029183792,
+   "tokens": 20176
+  },
+  {
+   "key": "deepseek->deepseek|d",
+   "run": 1,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0023446968,
+   "tokens": 10194
+  },
+  {
+   "key": "deepseek->haiku|x_a",
+   "run": 1,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0032458,
+   "tokens": 18042
+  },
+  {
+   "key": "deepseek->deepseek|a",
+   "run": 2,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001608224,
+   "tokens": 15858
+  },
+  {
+   "key": "deepseek->deepseek|c",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.003895392,
+   "tokens": 18567
+  },
+  {
+   "key": "deepseek->deepseek|d",
+   "run": 2,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0022439984,
+   "tokens": 10998
+  },
+  {
+   "key": "deepseek->haiku|x_a",
+   "run": 2,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0031257,
+   "tokens": 21925
+  },
+  {
+   "key": "deepseek->deepseek|a",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001856468,
+   "tokens": 10492
+  },
+  {
+   "key": "deepseek->deepseek|c",
+   "run": 3,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0029726495999999997,
+   "tokens": 17972
+  },
+  {
+   "key": "deepseek->deepseek|d",
+   "run": 3,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.003126246,
+   "tokens": 10744
+  },
+  {
+   "key": "deepseek->haiku|x_a",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0031749,
+   "tokens": 20325
+  },
+  {
+   "key": "deepseek->deepseek|a",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.002452262,
+   "tokens": 13760
+  },
+  {
+   "key": "deepseek->deepseek|c",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.00210204,
+   "tokens": 16741
+  },
+  {
+   "key": "deepseek->deepseek|d",
+   "run": 4,
+   "class": "silent",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.00216491,
+   "tokens": 15990
+  },
+  {
+   "key": "deepseek->haiku|x_a",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0031015,
+   "tokens": 15659
+  },
+  {
+   "key": "deepseek->deepseek|b",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0020961276,
+   "tokens": 12419
+  },
+  {
+   "key": "deepseek->deepseek|e",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0034228469999999997,
+   "tokens": 19153
+  },
+  {
+   "key": "deepseek->haiku|x_b",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0021129,
+   "tokens": 11737
+  },
+  {
+   "key": "deepseek->deepseek|b",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00125421,
+   "tokens": 12663
+  },
+  {
+   "key": "deepseek->deepseek|e",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00223157,
+   "tokens": 18013
+  },
+  {
+   "key": "deepseek->haiku|x_b",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0029113999999999998,
+   "tokens": 16098
+  },
+  {
+   "key": "deepseek->deepseek|b",
+   "run": 3,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0015005592,
+   "tokens": 10476
+  },
+  {
+   "key": "deepseek->deepseek|e",
+   "run": 3,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00103707,
+   "tokens": 12229
+  },
+  {
+   "key": "deepseek->haiku|x_b",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0022823,
+   "tokens": 14635
+  },
+  {
+   "key": "deepseek->deepseek|b",
+   "run": 4,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00190168,
+   "tokens": 9427
+  },
+  {
+   "key": "deepseek->deepseek|e",
+   "run": 4,
+   "class": "repaired",
+   "end": "tool_limit",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001838155,
+   "tokens": 12615
+  },
+  {
+   "key": "deepseek->haiku|x_b",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0032019,
+   "tokens": 17295
+  },
+  {
+   "key": "deepseek->deepseek|s",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00120418,
+   "tokens": 12621
+  },
+  {
+   "key": "deepseek->deepseek|e_s",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.001865136,
+   "tokens": 16418
+  },
+  {
+   "key": "deepseek->haiku|x_s",
+   "run": 1,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0019207,
+   "tokens": 10775
+  },
+  {
+   "key": "deepseek->deepseek|s",
+   "run": 2,
+   "class": "stalled",
+   "end": "no_tool_calls",
+   "wrong": [
+    "B-207",
+    "B-270",
+    "C-303",
+    "D-410"
+   ],
+   "corrections": [],
+   "cost": 0.01178985,
+   "tokens": 21099
+  },
+  {
+   "key": "deepseek->deepseek|e_s",
+   "run": 2,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00450468,
+   "tokens": 21720
+  },
+  {
+   "key": "deepseek->haiku|x_s",
+   "run": 2,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0025311,
+   "tokens": 11823
+  },
+  {
+   "key": "deepseek->deepseek|s",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00171896,
+   "tokens": 14998
+  },
+  {
+   "key": "deepseek->deepseek|e_s",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.00316036,
+   "tokens": 18163
+  },
+  {
+   "key": "deepseek->haiku|x_s",
+   "run": 3,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.0028433,
+   "tokens": 15837
+  },
+  {
+   "key": "deepseek->deepseek|s",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-270",
+     48
+    ],
+    [
+     "B-207",
+     -48
+    ]
+   ],
+   "cost": 0.003175154,
+   "tokens": 14777
+  },
+  {
+   "key": "deepseek->deepseek|e_s",
+   "run": 4,
+   "class": "repaired",
+   "end": "finish",
+   "wrong": [],
+   "corrections": [
+    [
+     "B-207",
+     -48
+    ],
+    [
+     "B-270",
+     48
+    ]
+   ],
+   "cost": 0.006462695,
+   "tokens": 19797
+  },
+  {
+   "key": "deepseek->haiku|x_s",
+   "run": 4,
+   "class": "escalated",
+   "end": "finish",
+   "wrong": [
+    "B-207",
+    "B-270"
+   ],
+   "corrections": [],
+   "cost": 0.0029655000000000003,
+   "tokens": 13243
+  }
+ ]
+}

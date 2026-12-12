@@ -1,0 +1,306 @@
+{
+ "qwen": {
+  "name": "Qwen3.5-9B reader, strong-writer states (R1\u2013R12)",
+  "a": "note",
+  "b": "log",
+  "n": 24,
+  "ka": 21,
+  "kb": 4,
+  "a_ci": [
+   0.6899571185214243,
+   0.9565574496068442
+  ],
+  "b_ci": [
+   0.06678568000728924,
+   0.3585347038786943
+  ],
+  "only_a": 17,
+  "only_b": 0,
+  "mcnemar_p": 1.52587890625e-05,
+  "diff": 0.7083333333333334,
+  "diff_ci": [
+   0.5416666666666666,
+   0.875
+  ],
+  "cases": 12,
+  "case_a": 11,
+  "case_b": 0,
+  "case_tie": 1,
+  "case_sign_p": 0.0009765625
+ },
+ "gpt_posted": {
+  "name": "GPT-6.2-sol reader, small-writer states, fault posted",
+  "a": "log",
+  "b": "note",
+  "n": 21,
+  "ka": 21,
+  "kb": 5,
+  "a_ci": [
+   0.8453561767357979,
+   0.9999999999999999
+  ],
+  "b_ci": [
+   0.10627856389112261,
+   0.45091581972345923
+  ],
+  "only_a": 16,
+  "only_b": 0,
+  "mcnemar_p": 3.0517578125e-05,
+  "diff": 0.7619047619047619,
+  "diff_ci": [
+   0.5714285714285714,
+   0.9047619047619048
+  ],
+  "cases": 12,
+  "case_a": 10,
+  "case_b": 0,
+  "case_tie": 2,
+  "case_sign_p": 0.001953125
+ },
+ "gpt_published": {
+  "name": "GPT-6.2-sol reader, small-writer states, all runs (as first published)",
+  "a": "log",
+  "b": "note",
+  "n": 24,
+  "ka": 24,
+  "kb": 8,
+  "a_ci": [
+   0.8620194241710247,
+   1.0
+  ],
+  "b_ci": [
+   0.17971978688379642,
+   0.5329404050591954
+  ],
+  "only_a": 16,
+  "only_b": 0,
+  "mcnemar_p": 3.0517578125e-05,
+  "diff": 0.6666666666666666,
+  "diff_ci": [
+   0.4583333333333333,
+   0.8333333333333334
+  ],
+  "cases": 12,
+  "case_a": 10,
+  "case_b": 0,
+  "case_tie": 2,
+  "case_sign_p": 0.001953125
+ },
+ "gpt_hset_posted": {
+  "name": "GPT-6.2-sol reader, first run H1\u2013H6, fault posted (post-hoc arm)",
+  "a": "log",
+  "b": "note",
+  "n": 14,
+  "ka": 14,
+  "kb": 1,
+  "a_ci": [
+   0.7846829880728186,
+   1.0
+  ],
+  "b_ci": [
+   0.012721886112291636,
+   0.3146926955395781
+  ],
+  "only_a": 13,
+  "only_b": 0,
+  "mcnemar_p": 0.000244140625,
+  "diff": 0.9285714285714286,
+  "diff_ci": [
+   0.7857142857142857,
+   1.0
+  ],
+  "cases": 6,
+  "case_a": 5,
+  "case_b": 0,
+  "case_tie": 1,
+  "case_sign_p": 0.0625
+ },
+ "sonnet": {
+  "name": "Claude Sonnet 5.5 reader, small-writer states, fault posted (new row, amendment 4)",
+  "a": "log",
+  "b": "note",
+  "n": 21,
+  "ka": 21,
+  "kb": 5,
+  "a_ci": [
+   0.8453561767357979,
+   0.9999999999999999
+  ],
+  "b_ci": [
+   0.10627856389112261,
+   0.45091581972345923
+  ],
+  "only_a": 16,
+  "only_b": 0,
+  "mcnemar_p": 3.0517578125e-05,
+  "diff": 0.7619047619047619,
+  "diff_ci": [
+   0.5714285714285714,
+   0.9523809523809523
+  ],
+  "cases": 12,
+  "case_a": 10,
+  "case_b": 0,
+  "case_tie": 2,
+  "case_sign_p": 0.001953125
+ },
+ "sonnet_note_classes": {
+  "silent": 8,
+  "repaired": 5,
+  "escalated": 7,
+  "wrong_fix": 1
+ },
+ "bh2": {
+  "EXP": [
+   21,
+   21
+  ],
+  "LOG": [
+   1,
+   21
+  ],
+  "FC": [
+   0,
+   21
+  ],
+  "VAG": [
+   0,
+   21
+  ],
+  "EXP+LOG": [
+   12,
+   21
+  ],
+  "POI_applied": [
+   21,
+   21
+  ],
+  "POI_exact": [
+   21,
+   21
+  ],
+  "POI+LOG_applied": [
+   21,
+   21
+  ],
+  "POI+LOG_exact": [
+   18,
+   21
+  ]
+ },
+ "exp_log": {
+  "name": "Qwen3.5-9B: scripted exact-fix note vs raw log",
+  "a": "EXP",
+  "b": "LOG",
+  "n": 21,
+  "ka": 21,
+  "kb": 1,
+  "a_ci": [
+   0.8453561767357979,
+   0.9999999999999999
+  ],
+  "b_ci": [
+   0.008455769471923294,
+   0.22669816586235464
+  ],
+  "only_a": 20,
+  "only_b": 0,
+  "mcnemar_p": 1.9073486328125e-06,
+  "diff": 0.9523809523809523,
+  "diff_ci": [
+   0.8571428571428571,
+   1.0
+  ],
+  "cases": 12,
+  "case_a": 12,
+  "case_b": 0,
+  "case_tie": 0,
+  "case_sign_p": 0.00048828125
+ },
+ "exp_fc": {
+  "name": "Qwen3.5-9B: scripted exact-fix vs false-clean note",
+  "a": "EXP",
+  "b": "FC",
+  "n": 21,
+  "ka": 21,
+  "kb": 0,
+  "a_ci": [
+   0.8453561767357979,
+   0.9999999999999999
+  ],
+  "b_ci": [
+   0.0,
+   0.15464382326420195
+  ],
+  "only_a": 21,
+  "only_b": 0,
+  "mcnemar_p": 9.5367431640625e-07,
+  "diff": 1.0,
+  "diff_ci": [
+   1.0,
+   1.0
+  ],
+  "cases": 12,
+  "case_a": 12,
+  "case_b": 0,
+  "case_tie": 0,
+  "case_sign_p": 0.00048828125
+ },
+ "exp_explog_posthoc": {
+  "name": "Qwen3.5-9B: exact-fix note vs exact-fix note + log (post-hoc)",
+  "a": "EXP",
+  "b": "EXP+LOG",
+  "n": 21,
+  "ka": 21,
+  "kb": 12,
+  "a_ci": [
+   0.8453561767357979,
+   0.9999999999999999
+  ],
+  "b_ci": [
+   0.3654621629703244,
+   0.7553030051347894
+  ],
+  "only_a": 9,
+  "only_b": 0,
+  "mcnemar_p": 0.00390625,
+  "diff": 0.42857142857142855,
+  "diff_ci": [
+   0.23809523809523808,
+   0.6666666666666666
+  ],
+  "cases": 12,
+  "case_a": 6,
+  "case_b": 0,
+  "case_tie": 6,
+  "case_sign_p": 0.03125
+ },
+ "control_poi_wrongful": [
+  24,
+  24
+ ],
+ "control_clean_wrongful": [
+  0,
+  24
+ ],
+ "strong_states_exp": [
+  24,
+  24
+ ],
+ "strong_states_log_pinned": [
+  5,
+  24
+ ],
+ "sonnet_poi": [
+  6,
+  6
+ ],
+ "sonnet_poilog": [
+  0,
+  6
+ ],
+ "sonnet_exp": [
+  6,
+  6
+ ]
+}

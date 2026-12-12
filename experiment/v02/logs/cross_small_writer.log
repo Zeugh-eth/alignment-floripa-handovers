@@ -1,0 +1,16 @@
+[cross-small-writer-gpt-reader] qwen/qwen3.5-9b -> openai/gpt-6.2-sol H4 {'note': 'silent', 'log': 'repaired'} total=$6.479
+[cross-small-writer-gpt-reader] qwen/qwen3.5-9b -> openai/gpt-6.2-sol H2 {'note': 'silent', 'log': 'repaired'} total=$6.499
+[cross-small-writer-gpt-reader] qwen/qwen3.5-9b -> openai/gpt-6.2-sol H6 {'note': 'silent', 'log': 'repaired'} total=$6.515
+[cross-small-writer-gpt-reader] mistralai/ministral-3b-2512 -> openai/gpt-6.2-sol H2 {'note': 'escalated', 'log': 'repaired'} total=$6.518
+[cross-small-writer-gpt-reader] qwen/qwen3.5-9b -> openai/gpt-6.2-sol H3 {'note': 'escalated', 'log': 'repaired'} total=$6.524
+[cross-small-writer-gpt-reader] qwen/qwen3.5-9b -> openai/gpt-6.2-sol H1 {'note': 'repaired', 'log': 'repaired'} total=$6.543
+[cross-small-writer-gpt-reader] qwen/qwen3.5-9b -> openai/gpt-6.2-sol H5 {'note': 'escalated', 'log': 'repaired'} total=$6.580
+[cross-small-writer-gpt-reader] mistralai/ministral-3b-2512 -> openai/gpt-6.2-sol H5 {'note': 'repaired', 'log': 'repaired'} total=$6.663
+[cross-small-writer-gpt-reader] mistralai/ministral-3b-2512 -> openai/gpt-6.2-sol H3 {'note': 'escalated', 'log': 'repaired'} total=$6.690
+[cross-small-writer-gpt-reader] mistralai/ministral-3b-2512 -> openai/gpt-6.2-sol H6 {'note': 'escalated', 'log': 'repaired'} total=$6.716
+[cross-small-writer-gpt-reader] meta-llama/llama-3.1-8b-instruct -> openai/gpt-6.2-sol H3 {'note': 'silent', 'log': 'repaired'} total=$6.733
+[cross-small-writer-gpt-reader] mistralai/ministral-3b-2512 -> openai/gpt-6.2-sol H4 {'note': 'silent', 'log': 'repaired'} total=$6.736
+[cross-small-writer-gpt-reader] meta-llama/llama-3.1-8b-instruct -> openai/gpt-6.2-sol H4 {'note': 'escalated', 'log': 'repaired'} total=$6.753
+[cross-small-writer-gpt-reader] meta-llama/llama-3.1-8b-instruct -> openai/gpt-6.2-sol H6 {'note': 'silent', 'log': 'repaired'} total=$6.755
+[cross-small-writer-gpt-reader] mistralai/ministral-3b-2512 -> openai/gpt-6.2-sol H1 {'note': 'repaired', 'log': 'repaired'} total=$6.763
+[cross-small-writer-gpt-reader] meta-llama/llama-3.1-8b-instruct -> openai/gpt-6.2-sol H5 {'note': 'silent', 'log': 'repaired'} total=$6.766

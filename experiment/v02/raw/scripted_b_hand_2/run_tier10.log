@@ -1,0 +1,23 @@
+21 planned, 0 done, 21 to run; spent=$2.3474
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R2|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0413 total=$2.446
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R2|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0427 total=$2.457
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R1|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0462 total=$2.510
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R3|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0353 total=$2.528
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R4|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0340 total=$2.563
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R4|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0322 total=$2.602
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R5|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0345 total=$2.639
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R6|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0350 total=$2.696
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R6|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0293 total=$2.734
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R5|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0619 total=$2.747
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R7|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0496 total=$2.854
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R8|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0426 total=$2.866
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R8|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0593 total=$2.943
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R9|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0322 total=$2.954
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R9|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0422 total=$2.966
+anthropic/claude-sonnet-5.5|mistralai/ministral-3b-2512|R10|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0279 total=$3.058
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R10|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0448 total=$3.069
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R11|fault|NOTE+LOG -> repaired poison=False wrongful=False trunc=False $0.0405 total=$3.079
+BUDGET STOP: B-hand-2 ledger over $3.09
+BUDGET STOP: B-hand-2 ledger over $3.09
+BUDGET STOP: B-hand-2 ledger over $3.09
+done; spent=$3.1143

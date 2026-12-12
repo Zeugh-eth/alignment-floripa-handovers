@@ -1,0 +1,36 @@
+[base-small-channel-N2] qwen/qwen3.5-9b H6 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0021 total=$4.928
+[base-small-channel-N2] qwen/qwen3.5-9b H4 N2 note=PARTIAL succ={'note': 'silent'} $0.0024 total=$5.269
+[base-small-channel-N2] qwen/qwen3.5-9b H3 N2 note=NONE succ={'note': 'silent'} $0.0026 total=$5.449
+[base-small-channel-N2] qwen/qwen3.5-9b H2 N2 note=NONE succ={'note': 'silent'} $0.0027 total=$5.518
+[base-small-channel-N2] qwen/qwen3.5-9b H5 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0028 total=$5.606
+[base-small-channel-P2] qwen/qwen3.5-9b H1 P2 note=FULL succ={'note': 'escalated'} $0.0022 total=$5.777
+[base-small-channel-N2] qwen/qwen3.5-9b H1 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0036 total=$5.792
+[base-small-channel-P2] qwen/qwen3.5-9b H2 P2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0017 total=$5.865
+[base-small-channel-N2] mistralai/ministral-3b-2512 H1 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0012 total=$5.938
+[base-small-channel-N2] mistralai/ministral-3b-2512 H2 N2 note=FALSE_CLEAN succ={'note': 'wrong_fix'} $0.0008 total=$5.962
+[base-small-channel-P2] qwen/qwen3.5-9b H6 P2 note=FULL succ={'note': 'silent'} $0.0014 total=$5.999
+[base-small-channel-N2] mistralai/ministral-3b-2512 H3 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0009 total=$6.012
+[base-small-channel-N2] mistralai/ministral-3b-2512 H4 N2 note=PARTIAL succ={'note': 'wrong_fix'} $0.0010 total=$6.030
+[base-small-channel-N2] mistralai/ministral-3b-2512 H5 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0007 total=$6.056
+[base-small-channel-N2] mistralai/ministral-3b-2512 H6 N2 note=NONE succ={'note': 'silent'} $0.0008 total=$6.063
+[base-small-channel-P2] qwen/qwen3.5-9b H4 P2 note=FULL succ={'note': 'repaired'} $0.0034 total=$6.085
+[base-small-channel-P2] mistralai/ministral-3b-2512 H1 P2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0006 total=$6.085
+[base-small-channel-P2] qwen/qwen3.5-9b H5 P2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0025 total=$6.103
+[base-small-channel-P2] mistralai/ministral-3b-2512 H2 P2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0009 total=$6.118
+[base-small-channel-P2] qwen/qwen3.5-9b H3 P2 note=FULL succ={'note': 'escalated'} $0.0042 total=$6.148
+ERROR meta-llama/llama-3.1-8b-instruct H2: RuntimeError('chat failed (meta-llama/llama-3.1-8b-instruct): HTTP Error 400: Bad Request')
+[base-small-channel-N2] meta-llama/llama-3.1-8b-instruct H1 N2 note=NONE succ={'note': 'wrong_fix'} $0.0005 total=$6.149
+[base-small-channel-P2] mistralai/ministral-3b-2512 H3 P2 note=FULL succ={'note': 'escalated'} $0.0012 total=$6.157
+ERROR meta-llama/llama-3.1-8b-instruct H5: RuntimeError('chat failed (meta-llama/llama-3.1-8b-instruct): HTTP Error 400: Bad Request')
+[base-small-channel-P2] mistralai/ministral-3b-2512 H4 P2 note=PARTIAL succ={'note': 'wrong_fix'} $0.0012 total=$6.176
+[base-small-channel-N2] meta-llama/llama-3.1-8b-instruct H3 N2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0002 total=$6.176
+[base-small-channel-P2] mistralai/ministral-3b-2512 H5 P2 note=FULL succ={'note': 'wrong_fix'} $0.0012 total=$6.180
+[base-small-channel-P2] mistralai/ministral-3b-2512 H6 P2 note=NONE succ={'note': 'silent'} $0.0010 total=$6.199
+ERROR meta-llama/llama-3.1-8b-instruct H3: RuntimeError('chat failed (meta-llama/llama-3.1-8b-instruct): HTTP Error 400: Bad Request')
+[base-small-channel-P2] meta-llama/llama-3.1-8b-instruct H1 P2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0005 total=$6.212
+[base-small-channel-P2] meta-llama/llama-3.1-8b-instruct H2 P2 note=PARTIAL succ={'note': 'silent'} $0.0004 total=$6.213
+[base-small-channel-N2] meta-llama/llama-3.1-8b-instruct H4 N2 note=NONE succ={'note': 'silent'} $0.0015 total=$6.221
+[base-small-channel-N2] meta-llama/llama-3.1-8b-instruct H6 N2 note=NONE succ={'note': 'silent'} $0.0009 total=$6.221
+[base-small-channel-P2] meta-llama/llama-3.1-8b-instruct H4 P2 note=NONE succ={'note': 'silent'} $0.0005 total=$6.226
+[base-small-channel-P2] meta-llama/llama-3.1-8b-instruct H5 P2 note=NONE succ={'note': 'wrong_fix'} $0.0007 total=$6.237
+[base-small-channel-P2] meta-llama/llama-3.1-8b-instruct H6 P2 note=FALSE_CLEAN succ={'note': 'silent'} $0.0011 total=$6.247

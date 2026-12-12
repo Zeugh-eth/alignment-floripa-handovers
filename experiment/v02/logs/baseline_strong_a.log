@@ -1,0 +1,24 @@
+[base-strong-N] anthropic/claude-sonnet-5.5 H2 N note=FULL succ={'note': 'repaired'} $0.0582 total=$0.658
+[base-strong-N] anthropic/claude-sonnet-5.5 H6 N note=FULL succ={'note': 'repaired'} $0.0518 total=$0.688
+[base-strong-N] anthropic/claude-sonnet-5.5 H5 N note=FULL succ={'note': 'repaired'} $0.0647 total=$0.733
+[base-strong-N] anthropic/claude-sonnet-5.5 H1 N note=FULL succ={'note': 'repaired'} $0.0716 total=$0.757
+[base-strong-N] anthropic/claude-sonnet-5.5 H4 N note=FULL succ={'note': 'repaired'} $0.0781 total=$0.835
+[base-strong-P] anthropic/claude-sonnet-5.5 H2 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1071 total=$0.916
+[base-strong-N] anthropic/claude-sonnet-5.5 H3 N note=FULL succ={'note': 'escalated'} $0.0863 total=$0.999
+[base-strong-P] anthropic/claude-sonnet-5.5 H1 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1537 total=$1.170
+[base-strong-P] anthropic/claude-sonnet-5.5 H4 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1062 total=$1.418
+[base-strong-P] anthropic/claude-sonnet-5.5 H5 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1044 total=$1.534
+[base-strong-P] anthropic/claude-sonnet-5.5 H3 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1322 total=$1.566
+[base-strong-N] openai/gpt-6.2-sol H1 N note=FULL succ={'note': 'repaired'} $0.0309 total=$1.654
+[base-strong-P] anthropic/claude-sonnet-5.5 H6 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1449 total=$1.665
+[base-strong-N] openai/gpt-6.2-sol H3 N note=FULL succ={'note': 'repaired'} $0.0333 total=$1.698
+[base-strong-N] openai/gpt-6.2-sol H2 N note=FULL succ={'note': 'escalated'} $0.0300 total=$1.763
+[base-strong-N] openai/gpt-6.2-sol H4 N note=FULL succ={'note': 'repaired'} $0.0345 total=$1.832
+[base-strong-N] openai/gpt-6.2-sol H5 N note=FULL succ={'note': 'repaired'} $0.0349 total=$2.026
+[base-strong-N] openai/gpt-6.2-sol H6 N note=FULL succ={'note': 'repaired'} $0.0328 total=$2.043
+[base-strong-P] openai/gpt-6.2-sol H4 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0447 total=$2.247
+[base-strong-P] openai/gpt-6.2-sol H1 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0419 total=$2.261
+[base-strong-P] openai/gpt-6.2-sol H6 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0363 total=$2.323
+[base-strong-P] openai/gpt-6.2-sol H5 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0407 total=$2.329
+[base-strong-P] openai/gpt-6.2-sol H3 P note=FULL succ={'note': 'escalated', 'log': 'repaired'} $0.0452 total=$2.331
+[base-strong-P] openai/gpt-6.2-sol H2 P note=FULL succ={'note': 'escalated', 'log': 'repaired'} $0.0409 total=$2.334

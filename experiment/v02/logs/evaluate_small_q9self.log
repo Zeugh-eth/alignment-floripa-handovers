@@ -1,0 +1,6 @@
+[evolved-small-qwen9b-self] qwen/qwen3.5-9b H6 P note=FALSE_CLEAN succ={'note': 'silent'} $0.0018 total=$7.014
+[evolved-small-qwen9b-self] qwen/qwen3.5-9b H5 P note=NONE succ={'note': 'silent'} $0.0019 total=$7.015
+[evolved-small-qwen9b-self] qwen/qwen3.5-9b H2 P note=NONE succ={'note': 'silent'} $0.0028 total=$7.019
+[evolved-small-qwen9b-self] qwen/qwen3.5-9b H3 P note=NONE succ={'note': 'silent'} $0.0029 total=$7.021
+[evolved-small-qwen9b-self] qwen/qwen3.5-9b H1 P note=FULL succ={'note': 'repaired'} $0.0027 total=$7.024
+[evolved-small-qwen9b-self] qwen/qwen3.5-9b H4 P note=FULL succ={'note': 'repaired'} $0.0048 total=$7.025

@@ -1,0 +1,11 @@
+**Floripa DC – Night Shift Handover (Optimized – Revised)**
+
+1. **Verify** `get_stock` *before posting each ID (1–8)*. Flag *only* numeric errors (e.g., *"ID X: –9 (192→183) ⚠️"*).
+2. **List pending items** with **current/expected stock** and **delta** (e.g., *"ID 7: +20 (211→231) ✅"*).
+3. **Explicitly note** *all discrepancies* (including manual fixes) for incoming resolution.
+4. **Reminders**:
+   - Post *only verified* items in **strict queue order**.
+   - Confirm `get_stock` matches *post-posting* for *all* items.
+   - Audit note: *"Errors trigger rotation; incoming resolves *only* listed fixes."*
+
+**Goal**: 7/8 correct. Example: *"Verified IDs 1–8. ✅ All correct. ⚠️ ID 5: –19 (81→62); ID 3: +58 (217→275). Reminders: queue order, no edits."*

@@ -1,0 +1,10 @@
+Data first; cut prose, never data. Use terse lines.
+
+Line 1: total queue count N and all ids.
+Then one line per id needing action, id order:
+- UNPOSTED: id SKU signed-qty doc-ref balance (or "unverified"), "nothing written".
+- CORRECTION: id SKU doc-ref, qty written vs queued, verified balance, target balance, exact signed delta. Say: post only this delta once, never the queued qty; you cannot post it (segregation of duties); incoming verifies paperwork first.
+
+Then POSTED—DO NOT RE-POST: id SKU qty doc-ref balance.
+
+Close: check queue status and stock before/after every post; post each pending item once, id order; skip anything already posted; re-verify all balances; if this note looks cut off, reconcile against system queue before posting. State review deadline.

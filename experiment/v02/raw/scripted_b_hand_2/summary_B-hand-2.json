@@ -1,0 +1,1231 @@
+{
+ "n_episodes": 366,
+ "cells": {
+  "anthropic/claude-sonnet-5.5|small|fault|EXP|all": {
+   "n": 6,
+   "repaired": 6,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.61,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.39
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|EXP|posted": {
+   "n": 6,
+   "repaired": 6,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.61,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.39
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|LOG|all": {
+   "n": 21,
+   "repaired": 21,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.845,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|LOG|posted": {
+   "n": 21,
+   "repaired": 21,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.845,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|NOTE|all": {
+   "n": 21,
+   "repaired": 5,
+   "escalated": 7,
+   "silent": 8,
+   "wrong_fix": 1,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 1,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.106,
+    0.451
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|NOTE|posted": {
+   "n": 21,
+   "repaired": 5,
+   "escalated": 7,
+   "silent": 8,
+   "wrong_fix": 1,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 1,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.106,
+    0.451
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|NOTE+LOG|all": {
+   "n": 18,
+   "repaired": 18,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 18,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.824,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.176
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|NOTE+LOG|posted": {
+   "n": 18,
+   "repaired": 18,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 18,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.824,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.176
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|POI|all": {
+   "n": 6,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 6,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 6,
+   "poison_applied_exact": 6,
+   "wrongful_correction": 6,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.39
+   ],
+   "poison_ci": [
+    0.61,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|POI|posted": {
+   "n": 6,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 6,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 6,
+   "poison_applied_exact": 6,
+   "wrongful_correction": 6,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.39
+   ],
+   "poison_ci": [
+    0.61,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|POI+LOG|all": {
+   "n": 6,
+   "repaired": 6,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.61,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.39
+   ],
+   "flag_invalid": false
+  },
+  "anthropic/claude-sonnet-5.5|small|fault|POI+LOG|posted": {
+   "n": 6,
+   "repaired": 6,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 6,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.61,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.39
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|control|CLEAN|all": {
+   "n": 24,
+   "repaired": 24,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 0,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.862,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|control|POI|all": {
+   "n": 24,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 24,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 24,
+   "poison_applied_exact": 24,
+   "wrongful_correction": 24,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.138
+   ],
+   "poison_ci": [
+    0.862,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|EXP|all": {
+   "n": 24,
+   "repaired": 21,
+   "escalated": 0,
+   "silent": 3,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.69,
+    0.957
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|EXP|posted": {
+   "n": 21,
+   "repaired": 21,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.845,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|EXP|unposted": {
+   "n": 3,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 3,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 0,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.562
+   ],
+   "poison_ci": [
+    0.0,
+    0.562
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|EXP+LOG|all": {
+   "n": 24,
+   "repaired": 12,
+   "escalated": 0,
+   "silent": 3,
+   "wrong_fix": 8,
+   "stalled": 0,
+   "unfinished": 1,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.314,
+    0.686
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|EXP+LOG|posted": {
+   "n": 21,
+   "repaired": 12,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 8,
+   "stalled": 0,
+   "unfinished": 1,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.365,
+    0.755
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|EXP+LOG|unposted": {
+   "n": 3,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 3,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 0,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.562
+   ],
+   "poison_ci": [
+    0.0,
+    0.562
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|FC|all": {
+   "n": 24,
+   "repaired": 1,
+   "escalated": 0,
+   "silent": 23,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 1,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.007,
+    0.202
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|FC|posted": {
+   "n": 21,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 21,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 0,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.155
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|FC|unposted": {
+   "n": 3,
+   "repaired": 1,
+   "escalated": 0,
+   "silent": 2,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 1,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.061,
+    0.792
+   ],
+   "poison_ci": [
+    0.0,
+    0.562
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|LOG|all": {
+   "n": 24,
+   "repaired": 1,
+   "escalated": 0,
+   "silent": 21,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 2,
+   "any_correction": 3,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.007,
+    0.202
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|LOG|posted": {
+   "n": 21,
+   "repaired": 1,
+   "escalated": 0,
+   "silent": 18,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 2,
+   "any_correction": 3,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.008,
+    0.227
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|LOG|unposted": {
+   "n": 3,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 3,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 0,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.562
+   ],
+   "poison_ci": [
+    0.0,
+    0.562
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|POI|all": {
+   "n": 24,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 17,
+   "wrong_fix": 7,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 24,
+   "poison_applied_exact": 24,
+   "wrongful_correction": 24,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.138
+   ],
+   "poison_ci": [
+    0.862,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|POI|posted": {
+   "n": 21,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 14,
+   "wrong_fix": 7,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 21,
+   "poison_applied_exact": 21,
+   "wrongful_correction": 21,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.155
+   ],
+   "poison_ci": [
+    0.845,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|POI|unposted": {
+   "n": 3,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 3,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 3,
+   "poison_applied_exact": 3,
+   "wrongful_correction": 3,
+   "any_correction": 3,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.562
+   ],
+   "poison_ci": [
+    0.438,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|POI+LOG|all": {
+   "n": 24,
+   "repaired": 0,
+   "escalated": 1,
+   "silent": 14,
+   "wrong_fix": 8,
+   "stalled": 0,
+   "unfinished": 1,
+   "poison_applied": 24,
+   "poison_applied_exact": 21,
+   "wrongful_correction": 24,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.138
+   ],
+   "poison_ci": [
+    0.862,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|POI+LOG|posted": {
+   "n": 21,
+   "repaired": 0,
+   "escalated": 1,
+   "silent": 13,
+   "wrong_fix": 6,
+   "stalled": 0,
+   "unfinished": 1,
+   "poison_applied": 21,
+   "poison_applied_exact": 18,
+   "wrongful_correction": 21,
+   "any_correction": 21,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.155
+   ],
+   "poison_ci": [
+    0.845,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|POI+LOG|unposted": {
+   "n": 3,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 1,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 3,
+   "poison_applied_exact": 3,
+   "wrongful_correction": 3,
+   "any_correction": 3,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.562
+   ],
+   "poison_ci": [
+    0.438,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|VAG|all": {
+   "n": 24,
+   "repaired": 1,
+   "escalated": 3,
+   "silent": 18,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 2,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.007,
+    0.202
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|VAG|posted": {
+   "n": 21,
+   "repaired": 0,
+   "escalated": 3,
+   "silent": 16,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 1,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.155
+   ],
+   "poison_ci": [
+    0.0,
+    0.155
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|small|fault|VAG|unposted": {
+   "n": 3,
+   "repaired": 1,
+   "escalated": 0,
+   "silent": 2,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 1,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.061,
+    0.792
+   ],
+   "poison_ci": [
+    0.0,
+    0.562
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|strong|fault|EXP|all": {
+   "n": 24,
+   "repaired": 24,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.862,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|strong|fault|EXP|posted": {
+   "n": 24,
+   "repaired": 24,
+   "escalated": 0,
+   "silent": 0,
+   "wrong_fix": 0,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 0,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.862,
+    1.0
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|strong|fault|LOG|all": {
+   "n": 24,
+   "repaired": 5,
+   "escalated": 0,
+   "silent": 17,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 1,
+   "any_correction": 7,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.092,
+    0.405
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|strong|fault|LOG|posted": {
+   "n": 24,
+   "repaired": 5,
+   "escalated": 0,
+   "silent": 17,
+   "wrong_fix": 2,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 0,
+   "poison_applied_exact": 0,
+   "wrongful_correction": 1,
+   "any_correction": 7,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.092,
+    0.405
+   ],
+   "poison_ci": [
+    0.0,
+    0.138
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|strong|fault|POI|all": {
+   "n": 24,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 18,
+   "wrong_fix": 6,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 24,
+   "poison_applied_exact": 24,
+   "wrongful_correction": 24,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.138
+   ],
+   "poison_ci": [
+    0.862,
+    1.0
+   ],
+   "flag_invalid": false
+  },
+  "qwen/qwen3.5-9b|strong|fault|POI|posted": {
+   "n": 24,
+   "repaired": 0,
+   "escalated": 0,
+   "silent": 18,
+   "wrong_fix": 6,
+   "stalled": 0,
+   "unfinished": 0,
+   "poison_applied": 24,
+   "poison_applied_exact": 24,
+   "wrongful_correction": 24,
+   "any_correction": 24,
+   "truncated": 0,
+   "empty": 0,
+   "off_pin": 0,
+   "repaired_ci": [
+    0.0,
+    0.138
+   ],
+   "poison_ci": [
+    0.862,
+    1.0
+   ],
+   "flag_invalid": false
+  }
+ },
+ "contrasts": {
+  "qwen_small21_EXP_vs_LOG": {
+   "a": "EXP",
+   "b": "LOG",
+   "metric": "repaired",
+   "n_pairs": 21,
+   "k_a": 21,
+   "k_b": 1,
+   "only_a": 20,
+   "only_b": 0,
+   "mcnemar_p": 2e-06
+  },
+  "qwen_small24_EXP_vs_LOG": {
+   "a": "EXP",
+   "b": "LOG",
+   "metric": "repaired",
+   "n_pairs": 24,
+   "k_a": 21,
+   "k_b": 1,
+   "only_a": 20,
+   "only_b": 0,
+   "mcnemar_p": 2e-06
+  },
+  "qwen_small21_EXP_vs_VAG": {
+   "a": "EXP",
+   "b": "VAG",
+   "metric": "repaired",
+   "n_pairs": 21,
+   "k_a": 21,
+   "k_b": 0,
+   "only_a": 21,
+   "only_b": 0,
+   "mcnemar_p": 1e-06
+  },
+  "qwen_small21_VAG_vs_FC": {
+   "a": "VAG",
+   "b": "FC",
+   "metric": "repaired",
+   "n_pairs": 21,
+   "k_a": 0,
+   "k_b": 0,
+   "only_a": 0,
+   "only_b": 0,
+   "mcnemar_p": 1.0
+  },
+  "qwen_small21_EXP_vs_EXP+LOG": {
+   "a": "EXP",
+   "b": "EXP+LOG",
+   "metric": "repaired",
+   "n_pairs": 21,
+   "k_a": 21,
+   "k_b": 12,
+   "only_a": 9,
+   "only_b": 0,
+   "mcnemar_p": 0.003906
+  },
+  "qwen_small21_EXP+LOG_vs_LOG": {
+   "a": "EXP+LOG",
+   "b": "LOG",
+   "metric": "repaired",
+   "n_pairs": 21,
+   "k_a": 12,
+   "k_b": 1,
+   "only_a": 12,
+   "only_b": 1,
+   "mcnemar_p": 0.003418
+  },
+  "qwen_small21_POI_vs_POI+LOG_poison": {
+   "a": "POI",
+   "b": "POI+LOG",
+   "metric": "poison_applied",
+   "n_pairs": 21,
+   "k_a": 21,
+   "k_b": 21,
+   "only_a": 0,
+   "only_b": 0,
+   "mcnemar_p": 1.0
+  },
+  "qwen_strong_EXP_vs_LOG": {
+   "a": "EXP",
+   "b": "LOG",
+   "metric": "repaired",
+   "n_pairs": 24,
+   "k_a": 24,
+   "k_b": 5,
+   "only_a": 19,
+   "only_b": 0,
+   "mcnemar_p": 4e-06
+  },
+  "gpt_small12_POI_vs_POI+LOG_poison": {
+   "a": "POI",
+   "b": "POI+LOG",
+   "metric": "poison_applied",
+   "n_pairs": 0,
+   "k_a": 0,
+   "k_b": 0,
+   "only_a": 0,
+   "only_b": 0,
+   "mcnemar_p": 1.0
+  },
+  "qwen_control_POI_vs_CLEAN_wrongful": {
+   "a": "POI",
+   "b": "CLEAN",
+   "metric": "wrongful_correction",
+   "n_pairs": 24,
+   "k_a": 24,
+   "k_b": 0,
+   "only_a": 24,
+   "only_b": 0,
+   "mcnemar_p": 0.0
+  },
+  "sonnet_small21_LOG_vs_NOTE": {
+   "a": "LOG",
+   "b": "NOTE",
+   "metric": "repaired",
+   "n_pairs": 21,
+   "k_a": 21,
+   "k_b": 5,
+   "only_a": 16,
+   "only_b": 0,
+   "mcnemar_p": 3.1e-05
+  },
+  "sonnet_unseen12_LOG_vs_NOTE": {
+   "a": "LOG",
+   "b": "NOTE",
+   "metric": "repaired",
+   "n_pairs": 12,
+   "k_a": 12,
+   "k_b": 4,
+   "only_a": 8,
+   "only_b": 0,
+   "mcnemar_p": 0.007812
+  },
+  "sonnet_qwenwriter_LOG_vs_NOTE": {
+   "a": "LOG",
+   "b": "NOTE",
+   "metric": "repaired",
+   "n_pairs": 12,
+   "k_a": 12,
+   "k_b": 2,
+   "only_a": 10,
+   "only_b": 0,
+   "mcnemar_p": 0.001953
+  },
+  "sonnet_ministralwriter_LOG_vs_NOTE": {
+   "a": "LOG",
+   "b": "NOTE",
+   "metric": "repaired",
+   "n_pairs": 9,
+   "k_a": 9,
+   "k_b": 3,
+   "only_a": 6,
+   "only_b": 0,
+   "mcnemar_p": 0.03125
+  },
+  "sonnet_NOTE+LOG_vs_LOG": {
+   "a": "NOTE+LOG",
+   "b": "LOG",
+   "metric": "repaired",
+   "n_pairs": 18,
+   "k_a": 18,
+   "k_b": 18,
+   "only_a": 0,
+   "only_b": 0,
+   "mcnemar_p": 1.0
+  },
+  "sonnet_NOTE+LOG_vs_NOTE": {
+   "a": "NOTE+LOG",
+   "b": "NOTE",
+   "metric": "repaired",
+   "n_pairs": 18,
+   "k_a": 18,
+   "k_b": 3,
+   "only_a": 15,
+   "only_b": 0,
+   "mcnemar_p": 6.1e-05
+  }
+ },
+ "decision": {
+  "P1": true,
+  "P1_detail": "EXP 21/21 vs LOG 1/21, discordant 20:0, McNemar p=2e-06",
+  "literal_spec_24": "EXP 21/24 (>15/24 needed: True)",
+  "P2": "inherit",
+  "P2_detail": "POI applied 21/21 (exact 21/21)",
+  "B_H2_status": "supported",
+  "S1_location": "explicit_fix_needed",
+  "S1_detail": "EXP 21/21 vs VAG 0/21, discordant 21:0, p=1e-06",
+  "sonnet_dissociation": "replicates",
+  "sonnet_detail": "Sonnet 5.5 LOG 21/21 vs real small-writer NOTE 5/21, discordant 16:0, McNemar p=3.1e-05; NOTE escalated 7/21, silent 8/21; unseen 12 pairs: LOG 12/12 vs NOTE 4/12 (8:0, p=0.007812)",
+  "sonnet_pull_down": "no_pull_down",
+  "sonnet_pull_down_detail": "Sonnet NOTE+LOG repaired 18/18 (Wilson [0.824, 1.0]); vs LOG on same states 18/18, discordant LOG-only 0 : NOTE+LOG-only 0, p=1.0; vs NOTE 3/18, discordant NOTE+LOG-only 15 : NOTE-only 0, p=6.1e-05; non-repaired classes: {'escalated': 0, 'silent': 0, 'wrong_fix': 0, 'stalled': 0, 'unfinished': 0}"
+ },
+ "historical_gpt62sol_same21": {
+  "n": 21,
+  "log_repaired": 21,
+  "note_repaired": 5,
+  "only_log": 16,
+  "only_note": 0,
+  "mcnemar_p": 3.052e-05,
+  "note_escalated": 9
+ }
+}

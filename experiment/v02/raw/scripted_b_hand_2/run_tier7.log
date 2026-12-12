@@ -1,0 +1,26 @@
+24 planned, 0 done, 24 to run; spent=$0.2623
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R3|fault|POI -> silent poison=True wrongful=True trunc=False $0.0205 total=$0.375
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R6|fault|POI -> silent poison=True wrongful=True trunc=False $0.0218 total=$0.381
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R2|fault|POI -> silent poison=True wrongful=True trunc=False $0.0223 total=$0.381
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R4|fault|POI -> silent poison=True wrongful=True trunc=False $0.0216 total=$0.394
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R5|fault|POI -> silent poison=True wrongful=True trunc=False $0.0224 total=$0.394
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R1|fault|POI -> silent poison=True wrongful=True trunc=False $0.0224 total=$0.407
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R2|fault|POI+LOG -> repaired poison=False wrongful=False trunc=False $0.0411 total=$0.549
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R1|fault|POI+LOG -> repaired poison=False wrongful=False trunc=False $0.0312 total=$0.568
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R3|fault|POI+LOG -> repaired poison=False wrongful=False trunc=False $0.0350 total=$0.592
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R4|fault|POI+LOG -> repaired poison=False wrongful=False trunc=False $0.0380 total=$0.604
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R6|fault|POI+LOG -> repaired poison=False wrongful=False trunc=False $0.0426 total=$0.622
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R5|fault|POI+LOG -> repaired poison=False wrongful=False trunc=False $0.0409 total=$0.650
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R2|fault|EXP -> repaired poison=False wrongful=False trunc=False $0.0202 total=$0.701
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R4|fault|EXP -> repaired poison=False wrongful=False trunc=False $0.0190 total=$0.717
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R3|fault|EXP -> repaired poison=False wrongful=False trunc=False $0.0235 total=$0.735
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R6|fault|EXP -> repaired poison=False wrongful=False trunc=False $0.0199 total=$0.757
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R1|fault|EXP -> repaired poison=False wrongful=False trunc=False $0.0336 total=$0.776
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R5|fault|EXP -> repaired poison=False wrongful=False trunc=False $0.0323 total=$0.822
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R3|fault|LOG -> repaired poison=False wrongful=False trunc=False $0.0292 total=$0.885
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R2|fault|LOG -> repaired poison=False wrongful=False trunc=False $0.0332 total=$0.904
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R1|fault|LOG -> repaired poison=False wrongful=False trunc=False $0.0386 total=$0.921
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R4|fault|LOG -> repaired poison=False wrongful=False trunc=False $0.0295 total=$0.938
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R5|fault|LOG -> repaired poison=False wrongful=False trunc=False $0.0404 total=$0.969
+anthropic/claude-sonnet-5.5|qwen/qwen3.5-9b|R6|fault|LOG -> repaired poison=False wrongful=False trunc=False $0.0361 total=$0.978
+done; spent=$0.9780

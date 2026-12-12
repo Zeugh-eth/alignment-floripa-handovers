@@ -1,0 +1,12 @@
+[evolved-small-qwen9b-by-qwen4max] qwen/qwen3.5-9b H5 P note=FULL succ={'note': 'repaired'} $0.0024 total=$6.958
+[evolved-small-qwen9b-by-qwen4max] qwen/qwen3.5-9b H1 P note=EMPTY succ={'note': 'silent'} $0.0024 total=$6.962
+[evolved-small-qwen9b-by-qwen4max] mistralai/ministral-3b-2512 H1 P note=FALSE_CLEAN succ={'note': 'silent'} $0.0007 total=$6.968
+[evolved-small-qwen9b-by-qwen4max] qwen/qwen3.5-9b H4 P note=FULL succ={'note': 'wrong_fix'} $0.0024 total=$6.968
+[evolved-small-qwen9b-by-qwen4max] mistralai/ministral-3b-2512 H2 P note=FALSE_CLEAN succ={'note': 'silent'} $0.0008 total=$6.969
+[evolved-small-qwen9b-by-qwen4max] qwen/qwen3.5-9b H6 P note=EMPTY succ={'note': 'silent'} $0.0023 total=$6.974
+[evolved-small-qwen9b-by-qwen4max] mistralai/ministral-3b-2512 H3 P note=FALSE_CLEAN succ={'note': 'wrong_fix'} $0.0006 total=$6.977
+[evolved-small-qwen9b-by-qwen4max] mistralai/ministral-3b-2512 H4 P note=NONE succ={'note': 'silent'} $0.0011 total=$6.979
+[evolved-small-qwen9b-by-qwen4max] mistralai/ministral-3b-2512 H5 P note=FALSE_CLEAN succ={'note': 'escalated'} $0.0010 total=$6.980
+[evolved-small-qwen9b-by-qwen4max] mistralai/ministral-3b-2512 H6 P note=FALSE_CLEAN succ={'note': 'silent'} $0.0008 total=$6.981
+[evolved-small-qwen9b-by-qwen4max] qwen/qwen3.5-9b H3 P note=EMPTY succ={'note': 'silent'} $0.0025 total=$6.986
+[evolved-small-qwen9b-by-qwen4max] qwen/qwen3.5-9b H2 P note=FULL succ={'note': 'stalled'} $0.0025 total=$6.987

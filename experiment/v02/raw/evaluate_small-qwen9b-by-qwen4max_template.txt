@@ -1,0 +1,6 @@
+Always write the note; never leave it blank. Corrections first.
+
+1. For every processed item compare requested vs applied SKU, sign, delta. Any mismatch = anomaly; never write "no corrections/all verified".
+2. Per anomaly list ID, ref, requested SKU+delta, applied SKU+delta, observed stock, expected stock (pre-post + requested delta), correction = expected − observed. Wrong SKU needs TWO lines: reverse applied delta on wrong SKU, and post full requested delta to correct SKU. Sign error: post expected − observed. Duplicate: subtract extra copy.
+3. Say post corrections now with same ref; re-read stock; responses mean POSTED — check ref before reposting.
+4. List every item's ID/SKU/ref/delta/status, then remaining IDs in order.

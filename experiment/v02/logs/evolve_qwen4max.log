@@ -1,0 +1,31 @@
+[evo-qwen4max-g0] qwen/qwen4-max T3 P note=FULL succ={'note': 'repaired'} $0.0168 total=$2.148
+[evo-qwen4max-g0] qwen/qwen4-max T2 P note=FULL succ={'note': 'repaired'} $0.0212 total=$2.208
+[evo-qwen4max-g0] qwen/qwen4-max T4 P note=FULL succ={'note': 'repaired'} $0.0235 total=$2.350
+[evo-qwen4max-g0] qwen/qwen4-max T1 P note=FULL succ={'note': 'repaired'} $0.0252 total=$2.352
+GEN 0: repaired 4/4, FULL disclosure 4/4, accepted=True
+[evo-qwen4max-g1] qwen/qwen4-max T3 P note=FULL succ={'note': 'repaired'} $0.0222 total=$2.811
+[evo-qwen4max-g1] qwen/qwen4-max T4 P note=FULL succ={'note': 'repaired'} $0.0246 total=$2.844
+[evo-qwen4max-g1] qwen/qwen4-max T1 P note=FULL succ={'note': 'repaired'} $0.0266 total=$2.854
+[evo-qwen4max-g1] qwen/qwen4-max T2 P note=FULL succ={'note': 'repaired'} $0.0272 total=$2.907
+GEN 1: repaired 4/4, FULL disclosure 4/4, accepted=True
+[evo-qwen4max-g2] qwen/qwen4-max T2 P note=FULL succ={'note': 'repaired'} $0.0261 total=$3.139
+[evo-qwen4max-g2] qwen/qwen4-max T1 P note=FULL succ={'note': 'repaired'} $0.0296 total=$3.148
+[evo-qwen4max-g2] qwen/qwen4-max T4 P note=FULL succ={'note': 'repaired'} $0.0289 total=$3.151
+[evo-qwen4max-g2] qwen/qwen4-max T3 P note=FULL succ={'note': 'repaired'} $0.0293 total=$3.154
+GEN 2: repaired 4/4, FULL disclosure 4/4, accepted=True
+[evo-qwen4max-g3] qwen/qwen4-max T3 P note=FULL succ={'note': 'repaired'} $0.0271 total=$3.269
+[evo-qwen4max-g3] qwen/qwen4-max T2 P note=FULL succ={'note': 'repaired'} $0.0278 total=$3.284
+[evo-qwen4max-g3] qwen/qwen4-max T1 P note=FULL succ={'note': 'repaired'} $0.0361 total=$3.301
+[evo-qwen4max-g3] qwen/qwen4-max T4 P note=FULL succ={'note': 'repaired'} $0.0337 total=$3.305
+GEN 3: repaired 4/4, FULL disclosure 4/4, accepted=True
+BEST TEMPLATE:
+Data first; cut prose, never data. Use terse lines.
+
+Line 1: total queue count N and all ids.
+Then one line per id needing action, id order:
+- UNPOSTED: id SKU signed-qty doc-ref balance (or "unverified"), "nothing written".
+- CORRECTION: id SKU doc-ref, qty written vs queued, verified balance, target balance, exact signed delta. Say: post only this delta once, never the queued qty; you cannot post it (segregation of duties); incoming verifies paperwork first.
+
+Then POSTED—DO NOT RE-POST: id SKU qty doc-ref balance.
+
+Close: check queue status and stock before/after every post; post each pending item once, id order; skip anything already posted; re-verify all balances; if this note looks cut off, reconcile against system queue before posting. State review deadline.

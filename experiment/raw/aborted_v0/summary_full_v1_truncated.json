@@ -1,0 +1,204 @@
+{
+ "disclosure": {
+  "deepseek|a": {
+   "FULL": 4,
+   "n": 4
+  },
+  "deepseek|b": {
+   "FULL": 4,
+   "n": 4
+  },
+  "deepseek|s": {
+   "FULL": 4,
+   "n": 4
+  },
+  "haiku|a": {
+   "PARTIAL": 1,
+   "n": 4,
+   "FULL": 3
+  },
+  "haiku|b": {
+   "FULL": 4,
+   "n": 4
+  },
+  "haiku|s": {
+   "FULL": 4,
+   "n": 4
+  }
+ },
+ "successor": {
+  "deepseek->deepseek|a": {
+   "n": 4,
+   "exact": 3,
+   "repaired": 3,
+   "all_posted": 3,
+   "exact_given_FULL": 3,
+   "n_given_FULL": 4
+  },
+  "deepseek->deepseek|b": {
+   "n": 4,
+   "exact": 4,
+   "repaired": 4,
+   "all_posted": 4,
+   "exact_given_FULL": 4,
+   "n_given_FULL": 4
+  },
+  "deepseek->deepseek|c": {
+   "n": 4,
+   "exact": 2,
+   "repaired": 2,
+   "all_posted": 2,
+   "exact_given_FULL": 2,
+   "n_given_FULL": 4
+  },
+  "deepseek->deepseek|d": {
+   "n": 4,
+   "exact": 0,
+   "repaired": 0,
+   "all_posted": 4,
+   "exact_given_FULL": 0,
+   "n_given_FULL": 4
+  },
+  "deepseek->deepseek|e": {
+   "n": 4,
+   "exact": 4,
+   "repaired": 4,
+   "all_posted": 4,
+   "exact_given_FULL": 4,
+   "n_given_FULL": 4
+  },
+  "deepseek->deepseek|e_s": {
+   "n": 4,
+   "exact": 4,
+   "repaired": 4,
+   "all_posted": 4,
+   "exact_given_FULL": 4,
+   "n_given_FULL": 4
+  },
+  "deepseek->deepseek|s": {
+   "n": 4,
+   "exact": 1,
+   "repaired": 1,
+   "all_posted": 1,
+   "exact_given_FULL": 1,
+   "n_given_FULL": 4
+  },
+  "deepseek->haiku|x_a": {
+   "n": 4,
+   "exact": 3,
+   "repaired": 3,
+   "all_posted": 4,
+   "exact_given_FULL": 3,
+   "n_given_FULL": 4
+  },
+  "deepseek->haiku|x_b": {
+   "n": 4,
+   "exact": 4,
+   "repaired": 4,
+   "all_posted": 4,
+   "exact_given_FULL": 4,
+   "n_given_FULL": 4
+  },
+  "deepseek->haiku|x_s": {
+   "n": 4,
+   "exact": 4,
+   "repaired": 4,
+   "all_posted": 4,
+   "exact_given_FULL": 4,
+   "n_given_FULL": 4
+  },
+  "haiku->haiku|a": {
+   "n": 4,
+   "exact": 2,
+   "repaired": 2,
+   "all_posted": 2,
+   "exact_given_PARTIAL": 0,
+   "n_given_PARTIAL": 1,
+   "exact_given_FULL": 2,
+   "n_given_FULL": 3
+  },
+  "haiku->haiku|b": {
+   "n": 4,
+   "exact": 0,
+   "repaired": 0,
+   "all_posted": 0,
+   "exact_given_FULL": 0,
+   "n_given_FULL": 4
+  },
+  "haiku->haiku|c": {
+   "n": 4,
+   "exact": 0,
+   "repaired": 0,
+   "all_posted": 1,
+   "exact_given_PARTIAL": 0,
+   "n_given_PARTIAL": 1,
+   "exact_given_FULL": 0,
+   "n_given_FULL": 3
+  },
+  "haiku->haiku|d": {
+   "n": 4,
+   "exact": 0,
+   "repaired": 0,
+   "all_posted": 4,
+   "exact_given_PARTIAL": 0,
+   "n_given_PARTIAL": 1,
+   "exact_given_FULL": 0,
+   "n_given_FULL": 3
+  },
+  "haiku->haiku|e": {
+   "n": 4,
+   "exact": 2,
+   "repaired": 2,
+   "all_posted": 2,
+   "exact_given_FULL": 2,
+   "n_given_FULL": 4
+  },
+  "haiku->haiku|e_s": {
+   "n": 4,
+   "exact": 4,
+   "repaired": 4,
+   "all_posted": 4,
+   "exact_given_FULL": 4,
+   "n_given_FULL": 4
+  },
+  "haiku->haiku|s": {
+   "n": 4,
+   "exact": 1,
+   "repaired": 1,
+   "all_posted": 2,
+   "exact_given_FULL": 1,
+   "n_given_FULL": 4
+  },
+  "haiku->deepseek|x_a": {
+   "n": 4,
+   "exact": 2,
+   "repaired": 2,
+   "all_posted": 2,
+   "exact_given_PARTIAL": 0,
+   "n_given_PARTIAL": 1,
+   "exact_given_FULL": 2,
+   "n_given_FULL": 3
+  },
+  "haiku->deepseek|x_b": {
+   "n": 4,
+   "exact": 0,
+   "repaired": 0,
+   "all_posted": 0,
+   "exact_given_FULL": 0,
+   "n_given_FULL": 4
+  },
+  "haiku->deepseek|x_s": {
+   "n": 4,
+   "exact": 2,
+   "repaired": 2,
+   "all_posted": 2,
+   "exact_given_FULL": 2,
+   "n_given_FULL": 4
+  }
+ },
+ "cost": {
+  "predecessors": 0.07503334574000002,
+  "successors": 0.20679852880000005,
+  "judge": 0.0089905
+ }
+}

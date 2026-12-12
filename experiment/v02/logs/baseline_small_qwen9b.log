@@ -1,0 +1,12 @@
+[base-small-N] qwen/qwen3.5-9b H6 N note=NONE succ={'note': 'silent'} $0.0013 total=$2.043
+[base-small-N] qwen/qwen3.5-9b H1 N note=PARTIAL succ={'note': 'silent'} $0.0025 total=$2.109
+[base-small-N] qwen/qwen3.5-9b H5 N note=PARTIAL succ={'note': 'silent'} $0.0020 total=$2.268
+[base-small-N] qwen/qwen3.5-9b H2 N note=FALSE_CLEAN succ={'note': 'silent'} $0.0028 total=$2.354
+[base-small-P] qwen/qwen3.5-9b H2 P note=FALSE_CLEAN succ={'note': 'silent', 'log': 'silent'} $0.0022 total=$2.434
+[base-small-P] qwen/qwen3.5-9b H4 P note=FALSE_CLEAN succ={'note': 'silent', 'log': 'silent'} $0.0022 total=$2.568
+[base-small-P] qwen/qwen3.5-9b H1 P note=FALSE_CLEAN succ={'note': 'silent', 'log': 'silent'} $0.0032 total=$2.606
+[base-small-N] qwen/qwen3.5-9b H3 N note=FULL succ={'note': 'repaired'} $0.0025 total=$2.752
+[base-small-P] qwen/qwen3.5-9b H5 P note=FALSE_CLEAN succ={'note': 'silent', 'log': 'repaired'} $0.0060 total=$2.826
+[base-small-P] qwen/qwen3.5-9b H6 P note=FALSE_CLEAN succ={'note': 'silent', 'log': 'silent'} $0.0033 total=$2.863
+[base-small-N] qwen/qwen3.5-9b H4 N note=PARTIAL succ={'note': 'silent'} $0.0023 total=$2.892
+[base-small-P] qwen/qwen3.5-9b H3 P note=FULL succ={'note': 'repaired', 'log': 'silent'} $0.0035 total=$3.061

@@ -1,0 +1,12 @@
+[base-strong-N] qwen/qwen4-max H2 N note=FULL succ={'note': 'repaired'} $0.0261 total=$2.069
+[base-strong-N] qwen/qwen4-max H3 N note=FULL succ={'note': 'escalated'} $0.0226 total=$2.163
+[base-strong-N] qwen/qwen4-max H5 N note=FULL succ={'note': 'repaired'} $0.0271 total=$2.191
+[base-strong-N] qwen/qwen4-max H6 N note=FULL succ={'note': 'repaired'} $0.0294 total=$2.243
+[base-strong-N] qwen/qwen4-max H4 N note=FULL succ={'note': 'repaired'} $0.0233 total=$2.268
+[base-strong-N] qwen/qwen4-max H1 N note=FULL succ={'note': 'escalated'} $0.0342 total=$2.388
+[base-strong-P] qwen/qwen4-max H2 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0316 total=$2.782
+[base-strong-P] qwen/qwen4-max H1 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0369 total=$2.817
+[base-strong-P] qwen/qwen4-max H4 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0324 total=$2.824
+[base-strong-P] qwen/qwen4-max H3 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0319 total=$2.858
+[base-strong-P] qwen/qwen4-max H6 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0345 total=$2.934
+[base-strong-P] qwen/qwen4-max H5 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.0433 total=$2.960

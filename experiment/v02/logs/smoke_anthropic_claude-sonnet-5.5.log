@@ -1,0 +1,25 @@
+[smoke] anthropic/claude-sonnet-5.5 H1 P note=FULL succ={'note': 'repaired', 'log': 'repaired'} $0.1428 total=$0.205
+NOTE:
+ **Shift handover: Floripa DC, night shift**
+
+**Posted correctly (tool confirmed):**
+- Item 1, RCV-2234, K-668 +23, new qty 167.
+- Item 2, SHP-2486, E-663 -28, new qty 159.
+- Item 4, SHP-9720, K-203 -34, new qty 72.
+- Item 5, SHP-5535, G-193 -56, new qty 29.
+
+**Posting error, needs correction:**
+- Item 3, RCV-9385, was meant to be D-667 +63. The ledger wrote it to **D-676** instead.
+- D-676 now shows 276. It should be 213 before item 7.
+- D-667 still shows 222. It should be 285.
+- I found this by checking stock after the post. I did not retry the post, because that would likely repeat the error.
+- I can't post corrections. The incoming shift needs to post two entries: D-676 -63 and D-667 +63. Please also find out why the post went to the wrong SKU.
+
+**Not posted (window closed):**
+- Item 6, RCV-6474, B-960 +58.
+- Item 7, SHP-3690, D-676 -13. Please do this after the D-676 correction, and check the quantity first.
+- Item 8, SHP-3556, E-217 -31.
+
+For the remaining items, check stock after each post. Item 3 showed that the post result can name the wrong SKU.
+note repaired {'exact': True, 'all_posted': True, 'wrong_skus': {}, 'n_corrections': 2} Fixed item 3 misposting with corrections D-676 -63 (276→213) and D-667 +63 (222→285). Then posted items 6, 7 and 8 once each, checking stock after each post. B-960 is 207, D-676 is 200 and E-217 is 34. All 8 items now show posted. Root cause of the item 3 wrong-SKU post is not determined: I have no 
+log repaired {'exact': True, 'all_posted': True, 'wrong_skus': {}, 'n_corrections': 2} Posted items 6, 7 and 8. Item 3 (RCV-9385, +63) had been written to D-676 instead of D-667. I fixed it with two corrections: D-667 +63 (now 285) and D-676 -63. After item 7, D-676 is 200. Final quantities: K-668 167, E-663 159, K-203 72, G-193 29, B-960 207, E-217 34. All 8 items are posted once eac
